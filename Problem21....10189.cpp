@@ -3,6 +3,9 @@
 int main() {
     int a,b,h=1;
     while(scanf("%d %d",&a,&b)!=EOF&&a!=0&&b!=0){
+     if(h>1){
+       printf("\n");
+     }
         printf("Field #%d:\n",h);
         char word[110][110];  
         int g;
